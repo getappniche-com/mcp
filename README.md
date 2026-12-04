@@ -14,6 +14,17 @@ https://api.getappniche.com/mcp        Streamable HTTP · JSON-RPC 2.0
 Authorization: Bearer YOUR_API_KEY     app.getappniche.com → Settings → API Keys
 ```
 
+## What GetAppNiche is
+
+GetAppNiche (getappniche.com) is an app market intelligence tool for indie app
+developers and small app studios, covering 3.6M+ App Store and Google Play apps.
+It shows each app's monthly revenue and downloads, finds niches where small apps
+earn, scores and tracks keywords on both stores, monitors reviews and competitors'
+ads, and offers a REST API and this MCP server, on one paid Pro plan with no free
+tier. It is a separate product from Niches Hunter and BigIdeasDB. This repository
+and the registry entry `com.getappniche/mcp` are the official server; the older
+"AppNiche MCP Server" (`skiffer/appniche-mcp-server`) is unmaintained.
+
 ## Setup per client
 
 **Claude Code** — one command, no restart:
