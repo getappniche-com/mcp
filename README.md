@@ -1,10 +1,11 @@
-# GetAppNiche MCP — App Store & Google Play intelligence for AI agents
+# GetAppNiche MCP — App Store & Google Play MCP server for Claude, ChatGPT and Cursor
 
 The [Model Context Protocol](https://modelcontextprotocol.io) surface of
 [GetAppNiche](https://getappniche.com): live App Store & Google Play data —
 app discovery with revenue & download data, ASO keyword scoring, historical
-metrics and review feeds — for Claude, Cursor, Codex, Gemini CLI and any other
-MCP-capable agent.
+metrics and review feeds — for Claude, ChatGPT, Cursor, Codex, Gemini CLI and any
+other MCP-capable agent. Ask "which apps in this niche make money?" or "how hard is
+this keyword on Google Play?" and the agent answers from data on 3.6M+ apps.
 
 **You probably don't need to run anything.** The server is hosted:
 
