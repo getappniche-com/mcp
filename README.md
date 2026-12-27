@@ -1,5 +1,7 @@
 # GetAppNiche MCP — App Store & Google Play MCP server for Claude, ChatGPT and Cursor
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-getappniche-com-mcp-c8f201b9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-getappniche-com-mcp-c8f201b9)
+
 The [Model Context Protocol](https://modelcontextprotocol.io) surface of
 [GetAppNiche](https://getappniche.com): live App Store & Google Play data —
 app discovery with revenue & download data, ASO keyword scoring, historical
